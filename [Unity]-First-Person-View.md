@@ -9,7 +9,11 @@ Every script is well documented and well structured for you to be able to unders
 everything works and be able to modify and improve it for your specific needs.
 This asset was made for free for everyone to support the Unity Community.
 
+![](http://forum.unity3d.com/attachments/firstpersonview_feature-jpg.155452/)
 
+![](http://forum.unity3d.com/attachments/firstpersonview_environmentfov-jpg.155453/)
+
+![](http://forum.unity3d.com/attachments/firstpersonview_environmentfovfpv-jpg.155454/)
 
 # **Features**
 
@@ -37,6 +41,7 @@ This asset was made for free for everyone to support the Unity Community.
 # **Limitations**
 
 As of now, the only limitations of this system are:
-­ * No support for Unity’s Terrain Engine Tree shadows. Normal trees put outside of the terrain system will work good.
+­ * No support for Unity’s Terrain Engine and Terrain Trees. (to be able to use the terrain with this system, you will need to put the terrain in another layer that is not rendered by the First Person View Camera). Normal trees put outside of the terrain system will work good.
+ * Forward Rendering currently not workin
 
 
