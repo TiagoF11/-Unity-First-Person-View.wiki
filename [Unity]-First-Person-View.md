@@ -40,7 +40,7 @@ This asset was made for free for everyone to support the Unity Community.
 
 # **Limitations**
 
-As of now, the only limitations of this system are:
+As of now, the only limitations of this system are
 ­ * No support for Unity’s Terrain Engine and Terrain Trees. (to be able to use the terrain with this system, you will need to put the terrain in another layer that is not rendered by the First Person View Camera). Normal trees put outside of the terrain system will work good.
  * Forward Rendering currently not workin
 
